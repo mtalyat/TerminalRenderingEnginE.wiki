@@ -66,3 +66,33 @@ Controls are individual components that can be added to an Application, such as 
 
 ## Label
 
+Labels are a very simple control that shows text, and nothing else. They, however, can be aligned in different ways. By default, labels are word wrapped, and aligned to the top left.
+
+**Setup:**
+
+    ...
+	// create label data
+	TREE_Control_LabelData labelData;
+	result = TREE_Control_LabelData_Init(&labelData, "Checkboxes:");
+	if (result)
+	{
+		printf("Failed to initialize label data: %s\n", TREE_Result_ToString(result));
+		return 1;
+	}
+
+	// create label
+	TREE_Control label;
+	result = TREE_Control_Label_Init(&label, NULL, &labelData);
+	if (result)
+	{
+		printf("Failed to initialize label: %s\n", TREE_Result_ToString(result));
+		return 1;
+	}
+
+**Teardown:**
+
+	TREE_Control_LabelData_Free(&labelData);
+	TREE_Control_Free(&label);
+    ...
+
+# WIP
