@@ -1,4 +1,4 @@
-# TREE Setup
+# TREE
 
 TREE is the library. The library itself has a little bit of initialization that needs to be completed before it can be fully functional. Always call `TREE_Init();` before using the library, and always call `TREE_Free();` when done using the library.
 
